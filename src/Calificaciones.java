@@ -57,7 +57,7 @@ public class Calificaciones {
         System.out.print("Ingrese el nombre del participante: ");
         String nombre = sc.nextLine();
         double[] califs = new double[5];
-        for (int i = 0; i < 5; i++) {
+        for (int i = 0; i < 5; i++) {//Pedir 5 datos
             System.out.print("Ingrese la calificación de la materia " + (i + 1) + ": ");
             califs[i] = sc.nextDouble();
         }
