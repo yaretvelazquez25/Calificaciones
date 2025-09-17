@@ -62,7 +62,7 @@ public class Calificaciones {
             califs[i] = sc.nextDouble();
         }
 
-        Calificaciones alumno = new Calificaciones(nombre, califs);
+        Calificaciones alumno = new Calificaciones(nombre, califs); // Crear objeto
         alumno.imprimirResultados();
 
         sc.close();
